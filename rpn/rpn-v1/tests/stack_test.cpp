@@ -10,7 +10,6 @@ TEST(CustomStackTest, Push)
         stack.push(value);
         EXPECT_EQ(stack.top(), value);
         EXPECT_EQ(stack.size(), static_cast<std::size_t>(value));
-
     }
 }
 
@@ -33,3 +32,7 @@ TEST(CustomStackTest, Pop)
     EXPECT_TRUE(stack.empty());
 }
 
+TEST(CustomStackTest, FaultingTop) {
+    rpncalc::CustomDoubleStack stack;
+    EXPECT_THROW(stack.top(), std::runtime_error);
+}
