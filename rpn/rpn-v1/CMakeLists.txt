@@ -5,11 +5,6 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(GTest CONFIG REQUIRED)
-
-message(STATUS "Toolchain: ${CMAKE_TOOLCHAIN_FILE}")
-message(STATUS "Triplet: ${VCPKG_TARGET_TRIPLET}")
-message(STATUS "GTest_DIR: ${GTest_DIR}")
-
 include(GoogleTest)
 
 enable_testing()

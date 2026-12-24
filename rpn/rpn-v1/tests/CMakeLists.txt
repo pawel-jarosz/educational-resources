@@ -1,6 +1,6 @@
 
-add_executable(my_tests test.cpp)
-target_link_libraries(my_tests PRIVATE GTest::gtest_main)
-target_include_directories(my_tests PRIVATE ${GTEST_INCLUDE_DIRS})
+add_executable(stack_test stack_test.cpp)
+target_link_libraries(stack_test PRIVATE GTest::gtest_main)
+target_include_directories(stack_test PRIVATE ${GTEST_INCLUDE_DIRS})
 
-gtest_discover_tests(my_tests)
+gtest_discover_tests(stack_test)
